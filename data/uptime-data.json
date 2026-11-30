@@ -7,20 +7,6 @@
     },
     "days": [
       {
-        "date": "2026-09-01",
-        "outages": {},
-        "related_events": [
-          {
-            "name": "Degraded performance on Claude for Microsoft Office 365",
-            "code": "nr3h7bw8b3k3"
-          },
-          {
-            "name": "Degraded performance on platform.claude.com and Claude for Microsoft Office 365",
-            "code": "3g3d55q6vk3h"
-          }
-        ]
-      },
-      {
         "date": "2026-09-02",
         "outages": {
           "p": 1590
@@ -720,6 +706,16 @@
             "code": "3vbyqgnswwxq"
           }
         ]
+      },
+      {
+        "date": "2026-11-30",
+        "outages": {},
+        "related_events": [
+          {
+            "name": "Claude for Microsoft 365 add-in missing for some users",
+            "code": "3vbyqgnswwxq"
+          }
+        ]
       }
     ]
   },
@@ -730,20 +726,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-01",
-        "outages": {},
-        "related_events": [
-          {
-            "name": "Delays in credit purchases",
-            "code": "620swtqyn24k"
-          },
-          {
-            "name": "Degraded performance on platform.claude.com and Claude for Microsoft Office 365",
-            "code": "3g3d55q6vk3h"
-          }
-        ]
-      },
       {
         "date": "2026-09-02",
         "outages": {},
@@ -1251,6 +1233,11 @@
         "date": "2026-11-29",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-11-30",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1261,11 +1248,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-01",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-02",
         "outages": {
@@ -1874,6 +1856,11 @@
         "date": "2026-11-29",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-11-30",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1884,11 +1871,6 @@
       "startDate": "2025-02-06"
     },
     "days": [
-      {
-        "date": "2026-09-01",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-02",
         "outages": {
@@ -2502,6 +2484,11 @@
         "date": "2026-11-29",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-11-30",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -2512,11 +2499,6 @@
       "startDate": "2026-04-01"
     },
     "days": [
-      {
-        "date": "2026-09-01",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-02",
         "outages": {
@@ -3168,6 +3150,11 @@
         "date": "2026-11-29",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-11-30",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -3178,11 +3165,6 @@
       "startDate": "2026-02-17"
     },
     "days": [
-      {
-        "date": "2026-09-01",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-02",
         "outages": {},
@@ -3625,6 +3607,11 @@
       },
       {
         "date": "2026-11-29",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-11-30",
         "outages": {},
         "related_events": []
       }
@@ -3638,11 +3625,6 @@
     },
     "days": [
       {
-        "date": "2026-09-01",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-02",
         "outages": {},
         "related_events": []
@@ -4084,6 +4066,11 @@
       },
       {
         "date": "2026-11-29",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-11-30",
         "outages": {},
         "related_events": []
       }
@@ -4097,11 +4084,6 @@
     },
     "days": [
       {
-        "date": "2026-09-01",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-02",
         "outages": {},
         "related_events": []
@@ -4543,6 +4525,11 @@
       },
       {
         "date": "2026-11-29",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-11-30",
         "outages": {},
         "related_events": []
       }
@@ -4556,11 +4543,6 @@
     },
     "days": [
       {
-        "date": "2026-09-01",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-02",
         "outages": {},
         "related_events": []
@@ -5002,6 +4984,11 @@
       },
       {
         "date": "2026-11-29",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-11-30",
         "outages": {},
         "related_events": []
       }
@@ -5020,11 +5007,6 @@
     },
     "days": [
       {
-        "date": "2026-09-01",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-02",
         "outages": {},
         "related_events": []
@@ -5446,6 +5428,10 @@
       },
       {
         "date": "2026-11-29",
+        "outages": {}
+      },
+      {
+        "date": "2026-11-30",
         "outages": {}
       }
     ]

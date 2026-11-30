@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:17:29.784Z",
+  "generated_at": "2026-11-30T15:18:55.102Z",
   "windows": {
     "24h": {
       "total_seconds": 86400,
@@ -12,11 +12,11 @@
     },
     "7d": {
       "total_seconds": 604800,
-      "major_seconds": 1221,
+      "major_seconds": 785,
       "critical_seconds": 0,
       "minor_seconds": 0,
       "stats": {
-        "incident_count": 5
+        "incident_count": 4
       }
     },
     "30d": {
@@ -32,9 +32,9 @@
       "total_seconds": 7776000,
       "major_seconds": 89870,
       "critical_seconds": 17627,
-      "minor_seconds": 292693,
+      "minor_seconds": 285819,
       "stats": {
-        "incident_count": 47
+        "incident_count": 45
       }
     }
   }
