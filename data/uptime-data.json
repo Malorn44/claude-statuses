@@ -7,27 +7,6 @@
     },
     "days": [
       {
-        "date": "2026-09-03",
-        "outages": {
-          "p": 11211
-        },
-        "related_events": [
-          {
-            "name": "Elevated errors for Claude Sonnet 5",
-            "code": "288w7p4hk1l1"
-          },
-          {
-            "name": "Elevated errors for multiple models",
-            "code": "461yvfrzpwtt"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-04",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-05",
         "outages": {},
         "related_events": []
@@ -709,6 +688,21 @@
         "date": "2026-12-01",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-02",
+        "outages": {},
+        "related_events": [
+          {
+            "name": "Delays in the arrival of purchased Claude credits",
+            "code": "fm226sc92blq"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -719,16 +713,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
-        "date": "2026-09-04",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-05",
         "outages": {},
@@ -1226,6 +1210,21 @@
         "date": "2026-12-01",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-02",
+        "outages": {},
+        "related_events": [
+          {
+            "name": "Delays in the arrival of purchased Claude credits",
+            "code": "fm226sc92blq"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1236,27 +1235,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-03",
-        "outages": {
-          "p": 11211
-        },
-        "related_events": [
-          {
-            "name": "Elevated errors for Claude Sonnet 5",
-            "code": "288w7p4hk1l1"
-          },
-          {
-            "name": "Elevated errors for multiple models",
-            "code": "461yvfrzpwtt"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-04",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-05",
         "outages": {},
@@ -1842,6 +1820,16 @@
         "date": "2026-12-01",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-02",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-03",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1852,27 +1840,6 @@
       "startDate": "2025-02-06"
     },
     "days": [
-      {
-        "date": "2026-09-03",
-        "outages": {
-          "p": 11212
-        },
-        "related_events": [
-          {
-            "name": "Elevated errors for Claude Sonnet 5",
-            "code": "288w7p4hk1l1"
-          },
-          {
-            "name": "Elevated errors for multiple models",
-            "code": "461yvfrzpwtt"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-04",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-05",
         "outages": {},
@@ -2463,6 +2430,16 @@
         "date": "2026-12-01",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-02",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-03",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -2473,27 +2450,6 @@
       "startDate": "2026-04-01"
     },
     "days": [
-      {
-        "date": "2026-09-03",
-        "outages": {
-          "p": 11212
-        },
-        "related_events": [
-          {
-            "name": "Elevated errors for Claude Sonnet 5",
-            "code": "288w7p4hk1l1"
-          },
-          {
-            "name": "Elevated errors for multiple models",
-            "code": "461yvfrzpwtt"
-          }
-        ]
-      },
-      {
-        "date": "2026-09-04",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-05",
         "outages": {},
@@ -3122,6 +3078,16 @@
         "date": "2026-12-01",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-02",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-03",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -3132,16 +3098,6 @@
       "startDate": "2026-02-17"
     },
     "days": [
-      {
-        "date": "2026-09-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
-        "date": "2026-09-04",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-05",
         "outages": {},
@@ -3579,6 +3535,16 @@
       },
       {
         "date": "2026-12-01",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-02",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-03",
         "outages": {},
         "related_events": []
       }
@@ -3592,16 +3558,6 @@
     },
     "days": [
       {
-        "date": "2026-09-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
-        "date": "2026-09-04",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-05",
         "outages": {},
         "related_events": []
@@ -4038,6 +3994,16 @@
       },
       {
         "date": "2026-12-01",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-02",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-03",
         "outages": {},
         "related_events": []
       }
@@ -4051,16 +4017,6 @@
     },
     "days": [
       {
-        "date": "2026-09-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
-        "date": "2026-09-04",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-05",
         "outages": {},
         "related_events": []
@@ -4497,6 +4453,16 @@
       },
       {
         "date": "2026-12-01",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-02",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-03",
         "outages": {},
         "related_events": []
       }
@@ -4510,16 +4476,6 @@
     },
     "days": [
       {
-        "date": "2026-09-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
-        "date": "2026-09-04",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-05",
         "outages": {},
         "related_events": []
@@ -4956,6 +4912,16 @@
       },
       {
         "date": "2026-12-01",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-02",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-03",
         "outages": {},
         "related_events": []
       }
@@ -4974,16 +4940,6 @@
     },
     "days": [
       {
-        "date": "2026-09-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
-        "date": "2026-09-04",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-05",
         "outages": {},
         "related_events": []
@@ -5398,6 +5354,14 @@
       },
       {
         "date": "2026-12-01",
+        "outages": {}
+      },
+      {
+        "date": "2026-12-02",
+        "outages": {}
+      },
+      {
+        "date": "2026-12-03",
         "outages": {}
       }
     ]
