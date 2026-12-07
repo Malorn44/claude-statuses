@@ -7,11 +7,6 @@
     },
     "days": [
       {
-        "date": "2026-09-08",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-09",
         "outages": {},
         "related_events": []
@@ -703,6 +698,18 @@
         "date": "2026-12-06",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-07",
+        "outages": {
+          "m": 3079
+        },
+        "related_events": [
+          {
+            "name": "Elevated errors for multiple models",
+            "code": "ghh37vs48662"
+          }
+        ]
       }
     ]
   },
@@ -713,11 +720,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-08",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-09",
         "outages": {},
@@ -1225,6 +1227,11 @@
         "date": "2026-12-06",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-07",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1235,11 +1242,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-08",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-09",
         "outages": {},
@@ -1830,6 +1832,18 @@
         "date": "2026-12-06",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-07",
+        "outages": {
+          "m": 3079
+        },
+        "related_events": [
+          {
+            "name": "Elevated errors for multiple models",
+            "code": "ghh37vs48662"
+          }
+        ]
       }
     ]
   },
@@ -1840,11 +1854,6 @@
       "startDate": "2025-02-06"
     },
     "days": [
-      {
-        "date": "2026-09-08",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-09",
         "outages": {},
@@ -2440,6 +2449,18 @@
         "date": "2026-12-06",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-07",
+        "outages": {
+          "m": 3079
+        },
+        "related_events": [
+          {
+            "name": "Elevated errors for multiple models",
+            "code": "ghh37vs48662"
+          }
+        ]
       }
     ]
   },
@@ -2450,11 +2471,6 @@
       "startDate": "2026-04-01"
     },
     "days": [
-      {
-        "date": "2026-09-08",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-09",
         "outages": {},
@@ -3088,6 +3104,18 @@
         "date": "2026-12-06",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-07",
+        "outages": {
+          "m": 3079
+        },
+        "related_events": [
+          {
+            "name": "Elevated errors for multiple models",
+            "code": "ghh37vs48662"
+          }
+        ]
       }
     ]
   },
@@ -3098,11 +3126,6 @@
       "startDate": "2026-02-17"
     },
     "days": [
-      {
-        "date": "2026-09-08",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-09",
         "outages": {},
@@ -3545,6 +3568,11 @@
       },
       {
         "date": "2026-12-06",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-07",
         "outages": {},
         "related_events": []
       }
@@ -3558,11 +3586,6 @@
     },
     "days": [
       {
-        "date": "2026-09-08",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-09",
         "outages": {},
         "related_events": []
@@ -4004,6 +4027,11 @@
       },
       {
         "date": "2026-12-06",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-07",
         "outages": {},
         "related_events": []
       }
@@ -4017,11 +4045,6 @@
     },
     "days": [
       {
-        "date": "2026-09-08",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-09",
         "outages": {},
         "related_events": []
@@ -4463,6 +4486,11 @@
       },
       {
         "date": "2026-12-06",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-07",
         "outages": {},
         "related_events": []
       }
@@ -4476,11 +4504,6 @@
     },
     "days": [
       {
-        "date": "2026-09-08",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-09",
         "outages": {},
         "related_events": []
@@ -4922,6 +4945,11 @@
       },
       {
         "date": "2026-12-06",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-07",
         "outages": {},
         "related_events": []
       }
@@ -4940,11 +4968,6 @@
     },
     "days": [
       {
-        "date": "2026-09-08",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-09",
         "outages": {},
         "related_events": []
@@ -5359,6 +5382,10 @@
       },
       {
         "date": "2026-12-06",
+        "outages": {}
+      },
+      {
+        "date": "2026-12-07",
         "outages": {}
       }
     ]

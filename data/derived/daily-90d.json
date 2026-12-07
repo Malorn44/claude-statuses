@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:22:53.689Z",
+  "generated_at": "2026-12-07T15:09:39.977Z",
   "rows": [
     {
       "id": "__aggregate__",
@@ -7,18 +7,9 @@
       "is_aggregate": true,
       "window_seconds": 7776000,
       "major_seconds": 77068,
-      "critical_seconds": 17627,
+      "critical_seconds": 20706,
       "minor_seconds": 285159,
       "days": [
-        {
-          "date": "2026-09-08",
-          "impact": "none",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
         {
           "date": "2026-09-09",
           "impact": "none",
@@ -929,6 +920,17 @@
           "minor_s": 0,
           "maintenance_s": 0,
           "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "critical",
+          "major_s": 0,
+          "critical_s": 3079,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": [
+            "ghh37vs48662"
+          ]
         }
       ]
     },
@@ -938,18 +940,9 @@
       "is_aggregate": false,
       "window_seconds": 7776000,
       "major_seconds": 29046,
-      "critical_seconds": 17627,
+      "critical_seconds": 20706,
       "minor_seconds": 256575,
       "days": [
-        {
-          "date": "2026-09-08",
-          "impact": "none",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
         {
           "date": "2026-09-09",
           "impact": "none",
@@ -1827,6 +1820,17 @@
           "minor_s": 0,
           "maintenance_s": 0,
           "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "critical",
+          "major_s": 0,
+          "critical_s": 3079,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": [
+            "ghh37vs48662"
+          ]
         }
       ]
     },
@@ -1834,20 +1838,11 @@
       "id": "w14q5j51spbm",
       "name": "Claude Platform on AWS",
       "is_aggregate": false,
-      "window_seconds": 2419200,
+      "window_seconds": 2505600,
       "major_seconds": 0,
       "critical_seconds": 0,
       "minor_seconds": 0,
       "days": [
-        {
-          "date": "2026-09-08",
-          "impact": "no_data",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
         {
           "date": "2026-09-09",
           "impact": "no_data",
@@ -2648,6 +2643,15 @@
           "minor_s": 0,
           "maintenance_s": 0,
           "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "none",
+          "major_s": 0,
+          "critical_s": 0,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": []
         }
       ]
     },
@@ -2660,15 +2664,6 @@
       "critical_seconds": 0,
       "minor_seconds": 26943,
       "days": [
-        {
-          "date": "2026-09-08",
-          "impact": "none",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
         {
           "date": "2026-09-09",
           "impact": "none",
@@ -3492,6 +3487,15 @@
           "minor_s": 0,
           "maintenance_s": 0,
           "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "none",
+          "major_s": 0,
+          "critical_s": 0,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": []
         }
       ]
     },
@@ -3499,20 +3503,11 @@
       "id": "69zh8pryjjgp",
       "name": "Claude in Microsoft Foundry",
       "is_aggregate": false,
-      "window_seconds": 2419200,
+      "window_seconds": 2505600,
       "major_seconds": 0,
       "critical_seconds": 0,
       "minor_seconds": 0,
       "days": [
-        {
-          "date": "2026-09-08",
-          "impact": "no_data",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
         {
           "date": "2026-09-09",
           "impact": "no_data",
@@ -4313,6 +4308,15 @@
           "minor_s": 0,
           "maintenance_s": 0,
           "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "none",
+          "major_s": 0,
+          "critical_s": 0,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": []
         }
       ]
     },
@@ -4322,18 +4326,9 @@
       "is_aggregate": false,
       "window_seconds": 7776000,
       "major_seconds": 34725,
-      "critical_seconds": 992,
+      "critical_seconds": 4071,
       "minor_seconds": 32566,
       "days": [
-        {
-          "date": "2026-09-08",
-          "impact": "none",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
         {
           "date": "2026-09-09",
           "impact": "none",
@@ -5178,6 +5173,17 @@
           "minor_s": 0,
           "maintenance_s": 0,
           "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "critical",
+          "major_s": 0,
+          "critical_s": 3079,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": [
+            "ghh37vs48662"
+          ]
         }
       ]
     },
@@ -5185,20 +5191,11 @@
       "id": "csth13wtqbd6",
       "name": "Claude Models on Google Cloud (Anthropic managed)",
       "is_aggregate": false,
-      "window_seconds": 2419200,
+      "window_seconds": 2505600,
       "major_seconds": 0,
       "critical_seconds": 0,
       "minor_seconds": 0,
       "days": [
-        {
-          "date": "2026-09-08",
-          "impact": "no_data",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
         {
           "date": "2026-09-09",
           "impact": "no_data",
@@ -5999,6 +5996,15 @@
           "minor_s": 0,
           "maintenance_s": 0,
           "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "none",
+          "major_s": 0,
+          "critical_s": 0,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": []
         }
       ]
     },
@@ -6008,18 +6014,9 @@
       "is_aggregate": false,
       "window_seconds": 7776000,
       "major_seconds": 42686,
-      "critical_seconds": 992,
+      "critical_seconds": 4071,
       "minor_seconds": 24071,
       "days": [
-        {
-          "date": "2026-09-08",
-          "impact": "none",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
         {
           "date": "2026-09-09",
           "impact": "none",
@@ -6864,6 +6861,17 @@
           "minor_s": 0,
           "maintenance_s": 0,
           "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "critical",
+          "major_s": 0,
+          "critical_s": 3079,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": [
+            "ghh37vs48662"
+          ]
         }
       ]
     },
@@ -6873,18 +6881,9 @@
       "is_aggregate": false,
       "window_seconds": 7776000,
       "major_seconds": 29581,
-      "critical_seconds": 992,
+      "critical_seconds": 4071,
       "minor_seconds": 45525,
       "days": [
-        {
-          "date": "2026-09-08",
-          "impact": "none",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
         {
           "date": "2026-09-09",
           "impact": "none",
@@ -7744,6 +7743,17 @@
           "minor_s": 0,
           "maintenance_s": 0,
           "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
+          "impact": "critical",
+          "major_s": 0,
+          "critical_s": 3079,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": [
+            "ghh37vs48662"
+          ]
         }
       ]
     },
@@ -7756,15 +7766,6 @@
       "critical_seconds": 0,
       "minor_seconds": 0,
       "days": [
-        {
-          "date": "2026-09-08",
-          "impact": "none",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
         {
           "date": "2026-09-09",
           "impact": "none",
@@ -8559,6 +8560,15 @@
         },
         {
           "date": "2026-12-06",
+          "impact": "none",
+          "major_s": 0,
+          "critical_s": 0,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
           "impact": "none",
           "major_s": 0,
           "critical_s": 0,
@@ -8578,15 +8588,6 @@
       "minor_seconds": 0,
       "days": [
         {
-          "date": "2026-09-08",
-          "impact": "none",
-          "major_s": 0,
-          "critical_s": 0,
-          "minor_s": 0,
-          "maintenance_s": 0,
-          "incident_ids": []
-        },
-        {
           "date": "2026-09-09",
           "impact": "none",
           "major_s": 0,
@@ -9380,6 +9381,15 @@
         },
         {
           "date": "2026-12-06",
+          "impact": "none",
+          "major_s": 0,
+          "critical_s": 0,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": []
+        },
+        {
+          "date": "2026-12-07",
           "impact": "none",
           "major_s": 0,
           "critical_s": 0,
