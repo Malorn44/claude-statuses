@@ -7,11 +7,6 @@
     },
     "days": [
       {
-        "date": "2026-09-10",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-11",
         "outages": {
           "p": 516
@@ -710,6 +705,16 @@
         "date": "2026-12-08",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-09",
+        "outages": {},
+        "related_events": [
+          {
+            "name": "Some users unable to make purchases in the Claude iOS app",
+            "code": "9hy5kp9hjyd2"
+          }
+        ]
       }
     ]
   },
@@ -720,11 +725,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-10",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-11",
         "outages": {},
@@ -1232,6 +1232,11 @@
         "date": "2026-12-08",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-09",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1242,16 +1247,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-10",
-        "outages": {},
-        "related_events": [
-          {
-            "name": "Elevated latency on the Claude API for some users",
-            "code": "2pt83vlkk7x7"
-          }
-        ]
-      },
       {
         "date": "2026-09-11",
         "outages": {
@@ -1844,6 +1839,11 @@
         "date": "2026-12-08",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-09",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1854,11 +1854,6 @@
       "startDate": "2025-02-06"
     },
     "days": [
-      {
-        "date": "2026-09-10",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-11",
         "outages": {
@@ -2461,6 +2456,11 @@
         "date": "2026-12-08",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-09",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -2471,20 +2471,6 @@
       "startDate": "2026-04-01"
     },
     "days": [
-      {
-        "date": "2026-09-10",
-        "outages": {},
-        "related_events": [
-          {
-            "name": "Degraded functionality for Claude Cowork on Windows",
-            "code": "r1pqn1kb4hvk"
-          },
-          {
-            "name": "Elevated latency on the Claude API for some users",
-            "code": "2pt83vlkk7x7"
-          }
-        ]
-      },
       {
         "date": "2026-09-11",
         "outages": {},
@@ -3116,6 +3102,11 @@
         "date": "2026-12-08",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-09",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -3126,11 +3117,6 @@
       "startDate": "2026-02-17"
     },
     "days": [
-      {
-        "date": "2026-09-10",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-11",
         "outages": {},
@@ -3573,6 +3559,11 @@
       },
       {
         "date": "2026-12-08",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-09",
         "outages": {},
         "related_events": []
       }
@@ -3586,11 +3577,6 @@
     },
     "days": [
       {
-        "date": "2026-09-10",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-11",
         "outages": {},
         "related_events": []
@@ -4032,6 +4018,11 @@
       },
       {
         "date": "2026-12-08",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-09",
         "outages": {},
         "related_events": []
       }
@@ -4045,11 +4036,6 @@
     },
     "days": [
       {
-        "date": "2026-09-10",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-11",
         "outages": {},
         "related_events": []
@@ -4491,6 +4477,11 @@
       },
       {
         "date": "2026-12-08",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-09",
         "outages": {},
         "related_events": []
       }
@@ -4504,11 +4495,6 @@
     },
     "days": [
       {
-        "date": "2026-09-10",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-11",
         "outages": {},
         "related_events": []
@@ -4950,6 +4936,11 @@
       },
       {
         "date": "2026-12-08",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-09",
         "outages": {},
         "related_events": []
       }
@@ -4968,11 +4959,6 @@
     },
     "days": [
       {
-        "date": "2026-09-10",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-11",
         "outages": {},
         "related_events": []
@@ -5385,6 +5371,10 @@
       },
       {
         "date": "2026-12-08",
+        "outages": {}
+      },
+      {
+        "date": "2026-12-09",
         "outages": {}
       }
     ]
