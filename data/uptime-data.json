@@ -7,11 +7,6 @@
     },
     "days": [
       {
-        "date": "2026-09-12",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-13",
         "outages": {},
         "related_events": []
@@ -708,6 +703,18 @@
         "date": "2026-12-10",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-11",
+        "outages": {
+          "p": 1679
+        },
+        "related_events": [
+          {
+            "name": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+            "code": "ny2cxjf1b0hr"
+          }
+        ]
       }
     ]
   },
@@ -718,11 +725,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-12",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-13",
         "outages": {},
@@ -1230,6 +1232,11 @@
         "date": "2026-12-10",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-11",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1240,11 +1247,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-12",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-13",
         "outages": {},
@@ -1830,6 +1832,18 @@
         "date": "2026-12-10",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-11",
+        "outages": {
+          "p": 1679
+        },
+        "related_events": [
+          {
+            "name": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+            "code": "ny2cxjf1b0hr"
+          }
+        ]
       }
     ]
   },
@@ -1840,11 +1854,6 @@
       "startDate": "2025-02-06"
     },
     "days": [
-      {
-        "date": "2026-09-12",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-13",
         "outages": {},
@@ -2440,6 +2449,18 @@
         "date": "2026-12-10",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-11",
+        "outages": {
+          "p": 1679
+        },
+        "related_events": [
+          {
+            "name": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+            "code": "ny2cxjf1b0hr"
+          }
+        ]
       }
     ]
   },
@@ -2450,16 +2471,6 @@
       "startDate": "2026-04-01"
     },
     "days": [
-      {
-        "date": "2026-09-12",
-        "outages": {},
-        "related_events": [
-          {
-            "name": "Degraded functionality for Claude Cowork on Windows",
-            "code": "r1pqn1kb4hvk"
-          }
-        ]
-      },
       {
         "date": "2026-09-13",
         "outages": {},
@@ -3077,6 +3088,18 @@
         "date": "2026-12-10",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-11",
+        "outages": {
+          "p": 1679
+        },
+        "related_events": [
+          {
+            "name": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+            "code": "ny2cxjf1b0hr"
+          }
+        ]
       }
     ]
   },
@@ -3087,11 +3110,6 @@
       "startDate": "2026-02-17"
     },
     "days": [
-      {
-        "date": "2026-09-12",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-13",
         "outages": {},
@@ -3534,6 +3552,11 @@
       },
       {
         "date": "2026-12-10",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-11",
         "outages": {},
         "related_events": []
       }
@@ -3547,11 +3570,6 @@
     },
     "days": [
       {
-        "date": "2026-09-12",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-13",
         "outages": {},
         "related_events": []
@@ -3993,6 +4011,11 @@
       },
       {
         "date": "2026-12-10",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-11",
         "outages": {},
         "related_events": []
       }
@@ -4006,11 +4029,6 @@
     },
     "days": [
       {
-        "date": "2026-09-12",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-13",
         "outages": {},
         "related_events": []
@@ -4452,6 +4470,11 @@
       },
       {
         "date": "2026-12-10",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-11",
         "outages": {},
         "related_events": []
       }
@@ -4465,11 +4488,6 @@
     },
     "days": [
       {
-        "date": "2026-09-12",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-13",
         "outages": {},
         "related_events": []
@@ -4911,6 +4929,11 @@
       },
       {
         "date": "2026-12-10",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-11",
         "outages": {},
         "related_events": []
       }
@@ -4929,11 +4952,6 @@
     },
     "days": [
       {
-        "date": "2026-09-12",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-13",
         "outages": {},
         "related_events": []
@@ -5344,6 +5362,10 @@
       },
       {
         "date": "2026-12-10",
+        "outages": {}
+      },
+      {
+        "date": "2026-12-11",
         "outages": {}
       }
     ]

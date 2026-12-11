@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-10T19:35:39.117Z",
+  "generated_at": "2026-12-11T20:47:08.149Z",
   "incidents": [
+    {
+      "id": "ny2cxjf1b0hr",
+      "name": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+      "impact": "major",
+      "created_at": "2026-12-11T00:49:32.191Z",
+      "started_at": "2026-12-11T00:49:32.182Z",
+      "resolved_at": "2026-12-11T01:17:31.795Z",
+      "components": [
+        {
+          "id": "rwppv331jlwc",
+          "name": "claude.ai"
+        },
+        {
+          "id": "k8w3r06qmzrp",
+          "name": "Claude API (api.anthropic.com)"
+        },
+        {
+          "id": "yyzkbfz2thpt",
+          "name": "Claude Code"
+        },
+        {
+          "id": "bpp5gb3hpjcl",
+          "name": "Claude Cowork"
+        }
+      ]
+    },
     {
       "id": "9hy5kp9hjyd2",
       "name": "Some users unable to make purchases in the Claude iOS app",
