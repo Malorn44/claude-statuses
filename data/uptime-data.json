@@ -7,11 +7,6 @@
     },
     "days": [
       {
-        "date": "2026-09-13",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-14",
         "outages": {},
         "related_events": []
@@ -715,6 +710,11 @@
             "code": "ny2cxjf1b0hr"
           }
         ]
+      },
+      {
+        "date": "2026-12-12",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -725,11 +725,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-13",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-14",
         "outages": {},
@@ -1237,6 +1232,11 @@
         "date": "2026-12-11",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-12",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1247,11 +1247,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-13",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-14",
         "outages": {},
@@ -1844,6 +1839,11 @@
             "code": "ny2cxjf1b0hr"
           }
         ]
+      },
+      {
+        "date": "2026-12-12",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1854,11 +1854,6 @@
       "startDate": "2025-02-06"
     },
     "days": [
-      {
-        "date": "2026-09-13",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-14",
         "outages": {},
@@ -2461,6 +2456,11 @@
             "code": "ny2cxjf1b0hr"
           }
         ]
+      },
+      {
+        "date": "2026-12-12",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -2471,16 +2471,6 @@
       "startDate": "2026-04-01"
     },
     "days": [
-      {
-        "date": "2026-09-13",
-        "outages": {},
-        "related_events": [
-          {
-            "name": "Degraded functionality for Claude Cowork on Windows",
-            "code": "r1pqn1kb4hvk"
-          }
-        ]
-      },
       {
         "date": "2026-09-14",
         "outages": {},
@@ -3100,6 +3090,11 @@
             "code": "ny2cxjf1b0hr"
           }
         ]
+      },
+      {
+        "date": "2026-12-12",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -3110,11 +3105,6 @@
       "startDate": "2026-02-17"
     },
     "days": [
-      {
-        "date": "2026-09-13",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-14",
         "outages": {},
@@ -3557,6 +3547,11 @@
       },
       {
         "date": "2026-12-11",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-12",
         "outages": {},
         "related_events": []
       }
@@ -3570,11 +3565,6 @@
     },
     "days": [
       {
-        "date": "2026-09-13",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-14",
         "outages": {},
         "related_events": []
@@ -4016,6 +4006,11 @@
       },
       {
         "date": "2026-12-11",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-12",
         "outages": {},
         "related_events": []
       }
@@ -4029,11 +4024,6 @@
     },
     "days": [
       {
-        "date": "2026-09-13",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-14",
         "outages": {},
         "related_events": []
@@ -4475,6 +4465,11 @@
       },
       {
         "date": "2026-12-11",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-12",
         "outages": {},
         "related_events": []
       }
@@ -4488,11 +4483,6 @@
     },
     "days": [
       {
-        "date": "2026-09-13",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-14",
         "outages": {},
         "related_events": []
@@ -4934,6 +4924,11 @@
       },
       {
         "date": "2026-12-11",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-12",
         "outages": {},
         "related_events": []
       }
@@ -4952,11 +4947,6 @@
     },
     "days": [
       {
-        "date": "2026-09-13",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-14",
         "outages": {},
         "related_events": []
@@ -5366,6 +5356,10 @@
       },
       {
         "date": "2026-12-11",
+        "outages": {}
+      },
+      {
+        "date": "2026-12-12",
         "outages": {}
       }
     ]
