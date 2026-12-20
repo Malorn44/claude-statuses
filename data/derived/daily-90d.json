@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:27:16.862Z",
+  "generated_at": "2026-12-20T10:04:17.780Z",
   "rows": [
     {
       "id": "__aggregate__",
@@ -8,7 +8,7 @@
       "window_seconds": 7776000,
       "major_seconds": 73331,
       "critical_seconds": 20706,
-      "minor_seconds": 338308,
+      "minor_seconds": 340529,
       "days": [
         {
           "date": "2026-09-22",
@@ -920,7 +920,7 @@
           "impact": "minor",
           "major_s": 0,
           "critical_s": 0,
-          "minor_s": 34037,
+          "minor_s": 36258,
           "maintenance_s": 0,
           "incident_ids": [
             "km1ylh66ddcx"
@@ -935,7 +935,7 @@
       "window_seconds": 7776000,
       "major_seconds": 25309,
       "critical_seconds": 20706,
-      "minor_seconds": 315767,
+      "minor_seconds": 317988,
       "days": [
         {
           "date": "2026-09-22",
@@ -1826,7 +1826,7 @@
           "impact": "minor",
           "major_s": 0,
           "critical_s": 0,
-          "minor_s": 34037,
+          "minor_s": 36258,
           "maintenance_s": 0,
           "incident_ids": [
             "km1ylh66ddcx"
