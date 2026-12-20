@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-19T09:59:21.522Z",
+  "generated_at": "2026-12-20T09:27:16.862Z",
   "incidents": [
+    {
+      "id": "km1ylh66ddcx",
+      "name": "Some users unable to sign in with Apple on the Claude iOS app",
+      "impact": "minor",
+      "created_at": "2026-12-19T17:55:43.013Z",
+      "started_at": "2026-12-19T17:55:43.002Z",
+      "resolved_at": null,
+      "components": [
+        {
+          "id": "rwppv331jlwc",
+          "name": "claude.ai"
+        }
+      ]
+    },
     {
       "id": "2bh29nlrjdcv",
       "name": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
