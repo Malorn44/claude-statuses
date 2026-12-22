@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:44:05.543Z",
+  "generated_at": "2026-12-22T11:29:00.062Z",
   "months": [
     {
       "key": "2023-07",
@@ -13284,11 +13284,20 @@
           "impact": "minor",
           "major_s": 0,
           "critical_s": 0,
-          "minor_s": 42246,
+          "minor_s": 59868,
           "maintenance_s": 0,
           "incident_ids": [
             "km1ylh66ddcx"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "impact": "none",
+          "major_s": 0,
+          "critical_s": 0,
+          "minor_s": 0,
+          "maintenance_s": 0,
+          "incident_ids": []
         }
       ]
     }

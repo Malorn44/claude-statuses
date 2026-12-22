@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-21T11:44:05.543Z",
+  "generated_at": "2026-12-22T11:29:00.062Z",
   "windows": {
     "24h": {
       "total_seconds": 86400,
       "major_seconds": 0,
       "critical_seconds": 0,
-      "minor_seconds": 42246,
+      "minor_seconds": 0,
       "stats": {
-        "incident_count": 1
+        "incident_count": 0
       }
     },
     "7d": {
       "total_seconds": 604800,
       "major_seconds": 281,
       "critical_seconds": 0,
-      "minor_seconds": 150503,
+      "minor_seconds": 168125,
       "stats": {
         "incident_count": 2
       }
@@ -23,7 +23,7 @@
       "total_seconds": 2592000,
       "major_seconds": 3181,
       "critical_seconds": 3079,
-      "minor_seconds": 158203,
+      "minor_seconds": 175825,
       "stats": {
         "incident_count": 11
       }
@@ -32,7 +32,7 @@
       "total_seconds": 7776000,
       "major_seconds": 68874,
       "critical_seconds": 20706,
-      "minor_seconds": 432917,
+      "minor_seconds": 450539,
       "stats": {
         "incident_count": 41
       }
