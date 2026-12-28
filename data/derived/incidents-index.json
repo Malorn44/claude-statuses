@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-27T11:07:04.761Z",
+  "generated_at": "2026-12-28T12:59:21.355Z",
   "incidents": [
+    {
+      "id": "vvbkfxvwkx5m",
+      "name": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "impact": "minor",
+      "created_at": "2026-12-27T11:21:30.516Z",
+      "started_at": "2026-12-27T11:21:30.507Z",
+      "resolved_at": "2026-12-27T13:14:16.690Z",
+      "components": [
+        {
+          "id": "yyzkbfz2thpt",
+          "name": "Claude Code"
+        },
+        {
+          "id": "bpp5gb3hpjcl",
+          "name": "Claude Cowork"
+        }
+      ]
+    },
     {
       "id": "km1ylh66ddcx",
       "name": "Some users unable to sign in with Apple on the Claude iOS app",

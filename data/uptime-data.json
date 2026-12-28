@@ -7,18 +7,6 @@
     },
     "days": [
       {
-        "date": "2026-09-29",
-        "outages": {
-          "p": 2990
-        },
-        "related_events": [
-          {
-            "name": "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API",
-            "code": "4xvtc2gnq73l"
-          }
-        ]
-      },
-      {
         "date": "2026-09-30",
         "outages": {},
         "related_events": []
@@ -723,6 +711,11 @@
         "date": "2026-12-27",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-28",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -733,16 +726,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-29",
-        "outages": {},
-        "related_events": [
-          {
-            "name": "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API",
-            "code": "4xvtc2gnq73l"
-          }
-        ]
-      },
       {
         "date": "2026-09-30",
         "outages": {},
@@ -1245,6 +1228,11 @@
         "date": "2026-12-27",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-28",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1255,16 +1243,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-09-29",
-        "outages": {},
-        "related_events": [
-          {
-            "name": "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API",
-            "code": "4xvtc2gnq73l"
-          }
-        ]
-      },
       {
         "date": "2026-09-30",
         "outages": {},
@@ -1845,6 +1823,11 @@
         "date": "2026-12-27",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2026-12-28",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1855,18 +1838,6 @@
       "startDate": "2025-02-06"
     },
     "days": [
-      {
-        "date": "2026-09-29",
-        "outages": {
-          "p": 2990
-        },
-        "related_events": [
-          {
-            "name": "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API",
-            "code": "4xvtc2gnq73l"
-          }
-        ]
-      },
       {
         "date": "2026-09-30",
         "outages": {},
@@ -2454,6 +2425,16 @@
       {
         "date": "2026-12-27",
         "outages": {},
+        "related_events": [
+          {
+            "name": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+            "code": "vvbkfxvwkx5m"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "outages": {},
         "related_events": []
       }
     ]
@@ -2465,18 +2446,6 @@
       "startDate": "2026-04-01"
     },
     "days": [
-      {
-        "date": "2026-09-29",
-        "outages": {
-          "p": 2990
-        },
-        "related_events": [
-          {
-            "name": "Elevated errors on claude.ai, Claude Code, Claude Cowork and the Claude API",
-            "code": "4xvtc2gnq73l"
-          }
-        ]
-      },
       {
         "date": "2026-09-30",
         "outages": {},
@@ -3076,6 +3045,16 @@
       {
         "date": "2026-12-27",
         "outages": {},
+        "related_events": [
+          {
+            "name": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+            "code": "vvbkfxvwkx5m"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "outages": {},
         "related_events": []
       }
     ]
@@ -3087,11 +3066,6 @@
       "startDate": "2026-02-17"
     },
     "days": [
-      {
-        "date": "2026-09-29",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-09-30",
         "outages": {},
@@ -3534,6 +3508,11 @@
       },
       {
         "date": "2026-12-27",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-28",
         "outages": {},
         "related_events": []
       }
@@ -3547,11 +3526,6 @@
     },
     "days": [
       {
-        "date": "2026-09-29",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-30",
         "outages": {},
         "related_events": []
@@ -3993,6 +3967,11 @@
       },
       {
         "date": "2026-12-27",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-28",
         "outages": {},
         "related_events": []
       }
@@ -4006,11 +3985,6 @@
     },
     "days": [
       {
-        "date": "2026-09-29",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-30",
         "outages": {},
         "related_events": []
@@ -4452,6 +4426,11 @@
       },
       {
         "date": "2026-12-27",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-28",
         "outages": {},
         "related_events": []
       }
@@ -4465,11 +4444,6 @@
     },
     "days": [
       {
-        "date": "2026-09-29",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-30",
         "outages": {},
         "related_events": []
@@ -4911,6 +4885,11 @@
       },
       {
         "date": "2026-12-27",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2026-12-28",
         "outages": {},
         "related_events": []
       }
@@ -4929,11 +4908,6 @@
     },
     "days": [
       {
-        "date": "2026-09-29",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-09-30",
         "outages": {},
         "related_events": []
@@ -5327,6 +5301,10 @@
       },
       {
         "date": "2026-12-27",
+        "outages": {}
+      },
+      {
+        "date": "2026-12-28",
         "outages": {}
       }
     ]
