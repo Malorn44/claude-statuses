@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:25:26.484Z",
+  "generated_at": "2026-12-30T11:49:10.221Z",
   "windows": {
     "24h": {
       "total_seconds": 86400,
@@ -25,16 +25,16 @@
       "critical_seconds": 3079,
       "minor_seconds": 182591,
       "stats": {
-        "incident_count": 8
+        "incident_count": 7
       }
     },
     "90d": {
       "total_seconds": 7776000,
       "major_seconds": 65884,
       "critical_seconds": 20706,
-      "minor_seconds": 457305,
+      "minor_seconds": 434764,
       "stats": {
-        "incident_count": 41
+        "incident_count": 40
       }
     }
   }
