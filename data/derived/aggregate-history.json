@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:14:08.734Z",
+  "generated_at": "2027-01-01T12:43:59.472Z",
   "months": [
     {
       "key": "2023-07",
@@ -13375,12 +13375,32 @@
         },
         {
           "date": "2026-12-31",
-          "impact": "none",
+          "impact": "minor",
           "major_s": 0,
           "critical_s": 0,
-          "minor_s": 0,
+          "minor_s": 23298,
           "maintenance_s": 0,
-          "incident_ids": []
+          "incident_ids": [
+            "69zc2j27fhhf"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2027-01",
+      "year": 2027,
+      "month": 1,
+      "days": [
+        {
+          "date": "2027-01-01",
+          "impact": "minor",
+          "major_s": 0,
+          "critical_s": 0,
+          "minor_s": 11948,
+          "maintenance_s": 0,
+          "incident_ids": [
+            "69zc2j27fhhf"
+          ]
         }
       ]
     }

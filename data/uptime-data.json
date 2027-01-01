@@ -7,11 +7,6 @@
     },
     "days": [
       {
-        "date": "2026-10-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-10-04",
         "outages": {},
         "related_events": []
@@ -715,7 +710,22 @@
       {
         "date": "2026-12-31",
         "outages": {},
-        "related_events": []
+        "related_events": [
+          {
+            "name": "Some purchases in the Claude iOS app failed or were delayed",
+            "code": "69zc2j27fhhf"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-01",
+        "outages": {},
+        "related_events": [
+          {
+            "name": "Some purchases in the Claude iOS app failed or were delayed",
+            "code": "69zc2j27fhhf"
+          }
+        ]
       }
     ]
   },
@@ -726,11 +736,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-10-03",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-10-04",
         "outages": {},
@@ -1228,6 +1233,11 @@
         "date": "2026-12-31",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2027-01-01",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1238,11 +1248,6 @@
       "startDate": "2023-07-11"
     },
     "days": [
-      {
-        "date": "2026-10-03",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-10-04",
         "outages": {},
@@ -1818,6 +1823,11 @@
         "date": "2026-12-31",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2027-01-01",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -1828,11 +1838,6 @@
       "startDate": "2025-02-06"
     },
     "days": [
-      {
-        "date": "2026-10-03",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-10-04",
         "outages": {},
@@ -2426,6 +2431,11 @@
         "date": "2026-12-31",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2027-01-01",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -2436,11 +2446,6 @@
       "startDate": "2026-04-01"
     },
     "days": [
-      {
-        "date": "2026-10-03",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-10-04",
         "outages": {},
@@ -3046,6 +3051,11 @@
         "date": "2026-12-31",
         "outages": {},
         "related_events": []
+      },
+      {
+        "date": "2027-01-01",
+        "outages": {},
+        "related_events": []
       }
     ]
   },
@@ -3056,11 +3066,6 @@
       "startDate": "2026-02-17"
     },
     "days": [
-      {
-        "date": "2026-10-03",
-        "outages": {},
-        "related_events": []
-      },
       {
         "date": "2026-10-04",
         "outages": {},
@@ -3503,6 +3508,11 @@
       },
       {
         "date": "2026-12-31",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2027-01-01",
         "outages": {},
         "related_events": []
       }
@@ -3516,11 +3526,6 @@
     },
     "days": [
       {
-        "date": "2026-10-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-10-04",
         "outages": {},
         "related_events": []
@@ -3962,6 +3967,11 @@
       },
       {
         "date": "2026-12-31",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2027-01-01",
         "outages": {},
         "related_events": []
       }
@@ -3975,11 +3985,6 @@
     },
     "days": [
       {
-        "date": "2026-10-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-10-04",
         "outages": {},
         "related_events": []
@@ -4421,6 +4426,11 @@
       },
       {
         "date": "2026-12-31",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2027-01-01",
         "outages": {},
         "related_events": []
       }
@@ -4434,11 +4444,6 @@
     },
     "days": [
       {
-        "date": "2026-10-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-10-04",
         "outages": {},
         "related_events": []
@@ -4880,6 +4885,11 @@
       },
       {
         "date": "2026-12-31",
+        "outages": {},
+        "related_events": []
+      },
+      {
+        "date": "2027-01-01",
         "outages": {},
         "related_events": []
       }
@@ -4898,11 +4908,6 @@
     },
     "days": [
       {
-        "date": "2026-10-03",
-        "outages": {},
-        "related_events": []
-      },
-      {
         "date": "2026-10-04",
         "outages": {},
         "related_events": []
@@ -5292,6 +5297,10 @@
       },
       {
         "date": "2026-12-31",
+        "outages": {}
+      },
+      {
+        "date": "2027-01-01",
         "outages": {}
       }
     ]
